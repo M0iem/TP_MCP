@@ -1,3 +1,6 @@
+![Status](https://img.shields.io/badge/status-completed-brightgreen)
+![Python](https://img.shields.io/badge/python-3.12+-blue)
+![MCP](https://img.shields.io/badge/MCP-1.0-purple)
 # TP Model Context Protocol (MCP) - Agents LLM
 
 ## Description
