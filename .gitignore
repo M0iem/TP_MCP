@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Environnement virtuel
+.venv/
+venv/
+ENV/
+env/
+
+# Fichiers de configuration sensibles
+.env
+*.key
+*.pem
+
+# Ollama
+ollama/
+.ollama/
+
+# Logs et débogage
+*.log
+*.pid
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
